@@ -1,0 +1,112 @@
+/* 全体のフォントなど */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+/* 青と白のストライプ背景（ブライトンのホームユニ） */
+.bg-stripes {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: repeating-linear-gradient(
+    90deg,
+    #0057b8 0px,
+    #0057b8 120px,
+    #ffffff 120px,
+    #ffffff 200px
+  );
+}
+
+/* 白いカード本体 */
+.stopwatch {
+  background: #ffffff;
+  width: 330px;
+  margin: 60px auto;
+  padding: 36px 40px;
+  text-align: center;
+  border-radius: 24px;
+  border: 5px solid #0057b8;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.35);
+}
+
+/* タイトルマーク（シーガル） */
+.seagull-icon {
+  font-size: 60px;
+  margin-bottom: 8px;
+}
+
+/* タイトル */
+h1 {
+  font-size: 19px;
+  font-weight: 800;
+  line-height: 1.3;
+  color: #0057b8;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+/* 時計部分 */
+.display {
+  font-size: 42px;
+  font-variant-numeric: tabular-nums;
+  background: #e2e8f0;
+  padding: 16px 24px;
+  border-radius: 16px;
+  border: 2px solid #0057b8;
+  margin-bottom: 20px;
+  letter-spacing: 0.05em;
+}
+
+/* ボタン */
+.buttons {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+button {
+  flex: 1;
+  padding: 10px 0;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 700;
+  transition: transform 0.1s, box-shadow 0.1s;
+  color: white;
+}
+
+/* Brightonカラー */
+#startBtn {
+  background: #f7d000; /* Yellow */
+  color: #3a2a00;
+}
+
+#pauseBtn {
+  background: #0057b8; /* Brighton Blue */
+}
+
+#resetBtn {
+  background: #1e293b; /* Dark Navy */
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.35);
+}
+
+button:active {
+  transform: translateY(1px);
+  box-shadow: none;
+}
+
+/* フッター */
+.footer {
+  margin-top: 16px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #0057b8;
+}
